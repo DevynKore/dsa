@@ -1,0 +1,9 @@
+.classpath
+.project
+*.class
+out/
+.idea
+*.iml
+*.jar
+word-list.txt
+simple-inheritance-example/
